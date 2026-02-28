@@ -1,0 +1,6 @@
+.error-message {
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  padding: 20px; background: #fef2f2; border: 1px solid #fecaca;
+  border-radius: 8px; text-align: center;
+}
+.error-text { color: #dc2626; margin: 0; }
